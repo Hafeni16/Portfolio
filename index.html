@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hafeni Nghidinwa Portfolio</title>
-<meta name="description" content="IT Project Manager in Switzerland – data platforms, migrations, rulesets and business applications.">
+<meta name="description" content="Data platforms, migrations, integrations and business applications in Switzerland – Zoho, Pimcore and automation.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://hafeni16.github.io/Portfolio/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23E2001A'/%3E%3Ctext x='8' y='46' font-family='Arial,Helvetica,sans-serif' font-weight='900' font-size='34' fill='%23fff' letter-spacing='-2'%3EHN%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230071E3'/%3E%3Ctext x='8' y='46' font-family='Arial,Helvetica,sans-serif' font-weight='900' font-size='34' fill='%23fff' letter-spacing='-2'%3EHN%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hafeni16.github.io/Portfolio/">
-<meta property="og:title" content="Hafeni Nghidinwa · IT Project Manager in Switzerland">
+<meta property="og:title" content="Hafeni Nghidinwa · Data platforms and integrations, Switzerland">
 <meta property="og:description" content="I turn messy data into systems that run on their own. Data platforms, migrations and automation, delivered with teams in Switzerland and India.">
 <meta property="og:image" content="https://hafeni16.github.io/Portfolio/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hafeni Nghidinwa","jobTitle":"IT Project Manager","url":"https://hafeni16.github.io/Portfolio/","image":"https://hafeni16.github.io/Portfolio/photo.jpg","email":"mailto:hafenihafa@gmail.com","sameAs":["https://www.linkedin.com/in/hafeni-nghidinwa-6b2158229"],"address":{"@type":"PostalAddress","addressCountry":"CH"},"knowsLanguage":["en","af","de"],"knowsAbout":["IT project management","Data migration","Rulesets","Pimcore","Zoho","SQL","REST APIs","Document automation"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hafeni Nghidinwa","jobTitle":"Data platforms and integrations","url":"https://hafeni16.github.io/Portfolio/","image":"https://hafeni16.github.io/Portfolio/photo.jpg","email":"mailto:hafenihafa@gmail.com","sameAs":["https://www.linkedin.com/in/hafeni-nghidinwa-6b2158229"],"address":{"@type":"PostalAddress","addressCountry":"CH"},"knowsLanguage":["en","af","de"],"knowsAbout":["IT project management","Data migration","Rulesets","Pimcore","Zoho","SQL","REST APIs","Document automation"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Schibsted+Grotesk:wght@500;700;800;900&family=Instrument+Sans:wght@400;500;600;700&family=Fragment+Mono&display=swap" rel="stylesheet">
@@ -821,6 +821,155 @@ details.deckwrap summary small{color:var(--muted)}
 .stat::after{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--red);transition:width .35s ease}
 .stat:hover::after{width:100%}
 @media (max-width:900px){.view.ov .hero .photo{order:2;max-width:170px}.view.ov .hero>div:first-child{order:1}}
+
+/* ===== Apple design layer (Nov 2026) =====
+   Apple neutrals + one blue accent, system type with size-specific tracking,
+   white surfaces with soft depth on a #F5F5F7 page, pill controls,
+   translucent chrome, press feedback on pointer-down, and
+   reduced-motion / reduced-transparency / more-contrast fallbacks. */
+:root:not(#_){
+  --paper:#F5F5F7; --surface:#FFFFFF; --ink:#1D1D1F; --muted:#6E6E73; --line:#E5E5EA;
+  --acc:#0071E3; --tint:#F5F5F7; --tint-r:#E8F1FC;
+  --ok:#1D1D1F; --warn:#B26B00; --bad:#D70015;
+  --font-display:-apple-system,"SF Pro Display",BlinkMacSystemFont,"Inter Display",Inter,"Helvetica Neue",Arial,sans-serif;
+  --font-body:-apple-system,"SF Pro Text",BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;
+  --font-mono:var(--font-body);
+  --ease:cubic-bezier(.25,1,.5,1);
+  --red:var(--acc); --rule:#D2D2D7;
+  --c1:var(--acc);--c2:var(--acc);--c3:var(--acc);--c4:var(--acc);--t1:#F5F5F7;--t2:#F5F5F7;--t3:#F5F5F7;--t4:#F5F5F7;
+  --r-xl:28px; --r-l:20px; --r-m:14px;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 6px 24px rgba(0,0,0,.05);
+  color-scheme:light;
+}
+body{background:var(--paper)!important;font-size:17px;line-height:1.47;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.022em}
+
+/* sidebar + running head: translucent material, hairline edges */
+.side{background:color-mix(in srgb,#fff 82%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-right:1px solid var(--line)!important}
+.vnav{border-top:0!important;gap:2px!important}
+.vnav a{border:0!important;border-radius:10px!important;padding:9px 10px!important}
+.vnav a:hover{background:rgba(0,0,0,.04)!important}
+.vnav a[aria-current="page"]{background:rgba(0,0,0,.06)!important;box-shadow:none!important;font-weight:600!important}
+.me-card img{border-radius:50%!important;filter:none!important}
+.lang{border-radius:980px!important;border:1px solid var(--line)!important;padding:2px;background:#fff}
+.lang button{border-radius:980px!important}
+.crumb{background:color-mix(in srgb,var(--paper) 72%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)!important;z-index:5}
+.crumb button{border-radius:50%!important;border:1px solid var(--line)!important;background:#fff!important;color:var(--ink)!important}
+.crumb button:hover{background:var(--ink)!important;color:#fff!important}
+.crumb .prog{bottom:-1px}.crumb .prog i{height:2px}
+
+/* buttons: Apple pills, feedback on press */
+.btn{border-radius:980px!important;font-weight:500!important;letter-spacing:-.01em!important;padding:12px 22px}
+.btn.primary{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+.btn.primary:hover{background:#0077ED!important;border-color:#0077ED!important}
+.btn:not(.primary){background:transparent!important;color:var(--acc)!important;border:1px solid var(--acc)!important}
+.btn:not(.primary):hover{background:var(--tint-r)!important}
+
+/* overview: hero on a white surface, portrait with soft depth */
+.view.ov .hero{background:var(--surface)!important;border:0!important;border-radius:var(--r-xl)!important;padding:48px!important;box-shadow:var(--shadow)}
+.view.ov .hero h1{font-weight:700!important;letter-spacing:-.04em!important;line-height:1.02!important}
+.view.ov .hero h1 em{color:var(--acc)}
+.view.ov .hero .sub{color:var(--muted)!important}
+.view.ov .hero .photo img{border-radius:var(--r-l)!important;filter:none!important;box-shadow:0 12px 32px rgba(0,0,0,.12)!important}
+.view.ov .hero .photo .avail{left:12px!important;bottom:12px!important;border-radius:980px!important;padding:6px 12px!important;background:rgba(255,255,255,.82)!important;color:var(--ink)!important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);text-transform:none!important;letter-spacing:0!important;font-weight:600!important;font-size:12px!important}
+.view.ov .hero .photo .avail i{background:#34C759!important}
+.me-card .av{text-transform:none!important;letter-spacing:0!important;font-size:12px!important;color:var(--muted)!important}
+.me-card .av i{background:#34C759!important}
+@media (prefers-reduced-motion:no-preference){
+ .me-card .av i,.view.ov .hero .photo .avail i{animation:pulseg 2.4s ease-in-out infinite!important}
+ @keyframes pulseg{0%,100%{box-shadow:0 0 0 0 rgba(52,199,89,.45)}50%{box-shadow:0 0 0 5px rgba(52,199,89,0)}}
+}
+.glance{background:var(--surface)!important;border-radius:var(--r-xl)!important;padding:28px 32px!important;box-shadow:var(--shadow)}
+.glance h3{color:var(--muted)!important}
+.glance dt,.glance dd{border-top:1px solid var(--line)!important}
+.glance dt{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:500!important}
+.stats{gap:16px!important}
+.stat{background:var(--surface)!important;border:0!important;border-radius:var(--r-l)!important;padding:22px 22px 20px!important;box-shadow:var(--shadow)!important}
+.stat::after{display:none}
+.stat .n{color:var(--ink)!important;font-weight:700!important;letter-spacing:-.04em}
+.stat.s2 .n{color:var(--acc)!important}
+.stat .l{color:var(--muted)!important}
+.pidx{background:var(--surface);border-top:0!important;border-radius:var(--r-xl);padding:8px 32px 12px;box-shadow:var(--shadow)}
+.pidx h3{color:var(--muted)!important}
+.prow{border-bottom:1px solid var(--line)!important}
+.prow:last-child{border-bottom:0!important}
+.prow b{font-weight:700!important;color:var(--muted)!important}
+.prow .tt{font-weight:600!important}
+
+/* project pages: one white surface per project */
+.proj{background:var(--surface)!important;border-radius:var(--r-xl)!important;padding:28px 40px!important;box-shadow:var(--shadow)}
+.ptop{border-bottom:1px solid var(--line)!important;display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 24px}
+.ptop .pill{background:transparent!important}
+.ptop .pill b{color:var(--ink)!important;font-weight:700!important;letter-spacing:-.05em!important;font-size:clamp(40px,4vw,56px)!important}
+.ptop .pill.val{align-self:center;margin-left:auto;background:var(--tint-r)!important;color:var(--acc)!important;border-radius:980px!important;padding:8px 16px!important;gap:8px!important;text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:500!important}
+.ptop .pill.val b{font:700 20px/1 var(--font-display)!important;letter-spacing:-.02em!important;color:var(--acc)!important}
+.ptop .pill.users{flex-basis:100%;color:var(--muted)!important}
+.proj h2{font-weight:700!important;letter-spacing:-.035em!important}
+.proj h2 span.hl{color:var(--acc)!important}
+.ptabs button{border-radius:980px!important;border:1px solid var(--line)!important;background:#fff}
+.ptabs button[aria-selected="true"]{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.beat{border-top:1px solid var(--line)!important;background:transparent!important}
+.beat h3{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:600!important}
+.beat p{font-weight:600!important;letter-spacing:-.015em}
+.card{background:var(--paper)!important;border:0!important;border-radius:var(--r-l)!important;box-shadow:none!important}
+.chrome{border-bottom:1px solid var(--line)!important}
+.seg{background:rgba(0,0,0,.05)!important;border-radius:980px!important;padding:2px;border:0!important}
+.seg button{border-radius:980px!important;border:0!important}
+.seg button[aria-pressed="true"]{background:#fff!important;color:var(--ink)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.track{border-radius:980px!important;background:rgba(0,0,0,.06)!important}
+.fill{border-radius:980px!important}
+.tools span{border-radius:980px!important;border:0!important;background:var(--paper)!important;text-transform:none!important;letter-spacing:0!important;font-size:12px!important;font-weight:500!important;color:var(--ink)}
+.pipe{background:transparent!important;border-top:1px solid var(--line)!important}
+.pipe::before{background:var(--line)!important}
+.pipe .ic{border-radius:12px!important;border:1px solid var(--line)!important}
+.pipe .st:last-child .ic{background:var(--acc)!important;border-color:var(--acc)!important}
+details.deckwrap{border:1px solid var(--line)!important;border-radius:var(--r-l)!important;overflow:hidden}
+.dnav button{border-radius:980px!important;border:1px solid var(--line)!important}
+.dots button{border-radius:980px!important}
+.kpis div,.ladder div,.inherit span,.arch .n{border-radius:var(--r-m)!important;border-color:var(--line)!important}
+.arch .n.hl,.inherit span.hl{background:var(--acc)!important;color:#fff!important}
+.code{border-radius:var(--r-m)!important}
+.cellbox{border-radius:var(--r-m)!important}
+[class*="card"],[class*="box"],.co,.exp>div{border-radius:var(--r-l)!important}
+.skillmap button{border-radius:980px!important;border:1px solid var(--line)!important}
+.skillmap button[aria-pressed="true"]{background:var(--ink)!important;color:#fff!important}
+.used div{border-radius:10px!important;border-color:var(--line)!important}
+.used div.on,.used div[aria-current],.used div.hit{background:var(--acc)!important;border-color:var(--acc)!important}
+.facts div{background:var(--surface)!important;border:0!important;border-radius:var(--r-l)!important;padding:20px!important;box-shadow:var(--shadow)}
+.facts h3{color:var(--muted)!important;text-transform:none!important;letter-spacing:0!important;font-size:13px!important}
+.people i{border-radius:50%!important;background:var(--acc)!important}
+.people i.ch{background:var(--ink)!important}
+
+/* CV & contact */
+.dl{border-top:0!important;background:var(--surface);border-radius:var(--r-xl);padding:8px 28px;box-shadow:var(--shadow);display:block!important}
+.dl div{background:transparent!important;border-bottom:1px solid var(--line)!important;padding:18px 0!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.dl div:last-child{border-bottom:0!important}
+.dl div b{flex:1 1 auto;font-weight:600}
+.dl div .note{flex-basis:100%;order:3;margin:0!important;color:var(--muted)}
+.dl a{border-radius:980px!important;border:1px solid var(--acc)!important;color:var(--acc)!important;background:transparent!important;padding:6px 16px!important;font-weight:600!important}
+.dl a:hover{background:var(--acc)!important;color:#fff!important}
+.contact{background:var(--ink)!important;border-radius:var(--r-xl)!important}
+.contact button{border-radius:980px!important}
+
+/* motion: press feedback on pointer-down; nothing jumps on hover */
+.btn:hover,.stat:hover{transform:none!important}
+@media (prefers-reduced-motion:no-preference){
+  .btn,.stat,.seg button,.lang button,.ptabs button,.dl a,.prow{transition:transform .1s ease-out,background-color .2s var(--ease),box-shadow .3s var(--ease),color .2s var(--ease)}
+  .btn:active,.seg button:active,.lang button:active,.ptabs button:active,.dl a:active,.crumb button:active{transform:scale(.97)}
+  .stat:hover{box-shadow:0 2px 4px rgba(0,0,0,.04),0 12px 32px rgba(0,0,0,.08)!important}
+}
+a:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent)!important;outline-offset:2px}
+@media (max-width:899px){
+  .view.ov .hero{padding:28px 22px!important}
+  .proj{padding:26px 20px!important;border-radius:var(--r-l)!important}
+  .glance,.pidx,.dl{padding-left:20px!important;padding-right:20px!important}
+  .ptop .pill.val{margin-left:0}
+  .view.ov .hero .photo{max-width:230px!important}
+}
+@media (prefers-reduced-transparency:reduce){.side,.crumb,.view.ov .hero .photo .avail{background:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+@media (prefers-contrast:more){:root:not(#_){--muted:#3A3A3C;--line:#8E8E93}.proj,.stat,.glance,.pidx,.dl,.view.ov .hero{border:1px solid var(--line)!important;box-shadow:none!important}}
+@media print{.proj,.stat,.glance,.pidx,.dl,.view.ov .hero{box-shadow:none!important}.side,.crumb{-webkit-backdrop-filter:none;backdrop-filter:none}}
+
 </style>
 </head>
 <body class="appmode">
@@ -853,8 +1002,8 @@ details.deckwrap summary small{color:var(--muted)}
 <aside class="side" aria-label="Profile and navigation">
   <div class="me-card">
     <img src="photo.jpg" alt="Hafeni Nghidinwa" width="64" height="64">
-    <div><b class="nm">Hafeni Nghidinwa</b><span class="rl"><span data-l="en">IT Project Manager</span><span data-l="de">IT-Projektleiter</span></span>
-    <span class="av"><i></i><span data-l="en">Available now</span><span data-l="de">Sofort verfügbar</span></span></div>
+    <div><b class="nm">Hafeni Nghidinwa</b><span class="rl"><span data-l="en">Data platforms · Integrations</span><span data-l="de">Datenplattformen · Integrationen</span></span>
+    <span class="av"><i></i><span data-l="en">Available from Feb 2027</span><span data-l="de">Verfügbar ab Feb. 2027</span></span></div>
   </div>
   <nav class="vnav" aria-label="Sections">
       <a href="#overview" data-v="overview"><b>~</b><span class="t"><span data-l="en">Overview</span><span data-l="de">Überblick</span></span></a>
@@ -885,7 +1034,7 @@ details.deckwrap summary small{color:var(--muted)}
 <section class="view ov" id="v-overview" data-view="overview" tabindex="-1">
 <div class="hero">
   <div>
-    <p class="hello"><span data-l="en">Hi, I'm Hafeni · IT Project Manager in Switzerland</span><span data-l="de">Hallo, ich bin Hafeni · IT-Projektleiter in der Schweiz</span></p>
+    <p class="hello"><span data-l="en">Hi, I'm Hafeni · based in Switzerland</span><span data-l="de">Hallo, ich bin Hafeni · in der Schweiz</span></p>
     <h1 data-l="en">I turn messy data into systems that <em>run on their own.</em></h1>
     <h1 data-l="de">Ich mache aus chaotischen Daten Systeme, die <em>selbst laufen.</em></h1>
     <p class="sub" data-l="en">Data platforms, migrations and automation, delivered with teams in Switzerland and India.</p>
@@ -897,17 +1046,17 @@ details.deckwrap summary small{color:var(--muted)}
   </div>
   <div class="photo">
     <img src="photo.jpg" alt="Hafeni Nghidinwa">
-    <span class="avail"><i></i><span data-l="en">Available now</span><span data-l="de">Sofort verfügbar</span></span>
+    <span class="avail"><i></i><span data-l="en">Available from Feb 2027</span><span data-l="de">Verfügbar ab Feb. 2027</span></span>
   </div>
 </div>
 
 <div class="glance" aria-label="Profile summary">
   <h3><span data-l="en">At a glance</span><span data-l="de">Auf einen Blick</span></h3>
   <dl>
-    <dt><span data-l="en">Role</span><span data-l="de">Rolle</span></dt><dd><span data-l="en">IT Project Manager · Data · Applications</span><span data-l="de">IT-Projektleiter · Daten · Applikationen</span></dd>
+    <dt><span data-l="en">Role</span><span data-l="de">Rolle</span></dt><dd><span data-l="en">Projects · Data · Applications</span><span data-l="de">Projekte · Daten · Applikationen</span></dd>
     <dt><span data-l="en">Based in</span><span data-l="de">Wohnort</span></dt><dd><span data-l="en">Switzerland</span><span data-l="de">Schweiz</span></dd>
     <dt><span data-l="en">Permit</span><span data-l="de">Bewilligung</span></dt><dd>B</dd>
-    <dt><span data-l="en">Status</span><span data-l="de">Status</span></dt><dd class="ok"><span data-l="en">Available</span><span data-l="de">Verfügbar</span></dd>
+    <dt><span data-l="en">Status</span><span data-l="de">Status</span></dt><dd class="ok"><span data-l="en">From 1 Feb 2027</span><span data-l="de">Ab 1. Feb. 2027</span></dd>
     <dt>Stack</dt><dd>Pimcore · Zoho One · SQL · REST APIs · Spring Boot · Doxis AI.dp</dd>
     <dt>Teams</dt><dd><span data-l="en">~30 India · 8 Switzerland</span><span data-l="de">~30 Indien · 8 Schweiz</span></dd>
     <dt><span data-l="en">Languages</span><span data-l="de">Sprachen</span></dt><dd><span data-l="en">English (native) · Afrikaans (native) · German (B1)</span><span data-l="de">Englisch (Muttersprache) · Afrikaans (Muttersprache) · Deutsch (B1)</span></dd>
@@ -926,14 +1075,14 @@ details.deckwrap summary small{color:var(--muted)}
 
 <section class="view" id="v-p1" data-view="p1" tabindex="-1">
 <article class="proj p1" id="p1">
-  <div class="ptop"><span class="pill"><b>01</b> <span data-l="en">Client project · Logista · 2023–today</span><span data-l="de">Kundenprojekt · Logista · 2023–heute</span></span><span class="pill users"><span data-l="en">Used by: invoice processing team and client staff</span><span data-l="de">Genutzt von: Rechnungsteam und Mitarbeitende des Kunden</span></span></div>
+  <div class="ptop"><span class="pill"><b>01</b> <span data-l="en">Client project · Logista · 2023–today</span><span data-l="de">Kundenprojekt · Logista · 2023–heute</span></span><span class="pill val"><b>CHF 1M+</b> <span data-l="en">project volume</span><span data-l="de">Projektvolumen</span></span><span class="pill users"><span data-l="en">Used by: invoice processing team and client staff</span><span data-l="de">Genutzt von: Rechnungsteam und Mitarbeitende des Kunden</span></span></div>
   <h2 data-l="en">Invoices that <span class="hl">process themselves</span></h2>
   <h2 data-l="de">Rechnungen, die <span class="hl">sich selbst verarbeiten</span></h2>
   <div class="pgrid">
     <div class="story">
-      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-alert"/></svg></div><div><h3 data-l="en">Problem</h3><h3 data-l="de">Problem</h3><p data-l="en">700+ suppliers, an old system, ~15% errors. Growth meant more staff.</p><p data-l="de">700+ Lieferanten, ein altes System, ca. 15 % Fehler. Wachstum hiess mehr Personal.</p></div></div>
-      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-tool"/></svg></div><div><h3 data-l="en">What I did</h3><h3 data-l="de">Was ich tat</h3><p data-l="en">Led the new platform, wrote the invoice rules, ran a live switch-over.</p><p data-l="de">Neue Plattform geleitet, Rechnungsregeln definiert, Live-Umstellung geführt.</p></div></div>
-      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-up"/></svg></div><div><h3 data-l="en">Result</h3><h3 data-l="de">Ergebnis</h3><p data-l="en">Double the capacity, 80% faster, almost no errors.</p><p data-l="de">Doppelte Kapazität, 80 % schneller, fast keine Fehler.</p></div></div>
+      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-alert"/></svg></div><div><h3 data-l="en">Problem</h3><h3 data-l="de">Problem</h3><p data-l="en">Over 700 suppliers went through an old system with about 15% errors, and more volume meant hiring more staff.</p><p data-l="de">Über 700 Lieferanten liefen über ein altes System mit ca. 15 % Fehlern, und mehr Volumen hiess mehr Personal.</p></div></div>
+      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-tool"/></svg></div><div><h3 data-l="en">What I did</h3><h3 data-l="de">Was ich tat</h3><p data-l="en">Run the project day to day on my own: led the new platform, wrote the invoice rules, ran a live switch-over and built a controlling dashboard as a second check.</p><p data-l="de">Führe das Projekt im Alltag selbständig: neue Plattform geleitet, Rechnungsregeln definiert, Live-Umstellung geführt und ein Controlling-Dashboard als zweite Kontrolle aufgebaut.</p></div></div>
+      <div class="beat"><div class="ic"><svg width="22" height="22"><use href="#i-up"/></svg></div><div><h3 data-l="en">Result</h3><h3 data-l="de">Ergebnis</h3><p data-l="en">The same team now handles twice as many invoices, 80% faster, with an error rate under 0.5%.</p><p data-l="de">Dasselbe Team verarbeitet doppelt so viele Rechnungen, 80 % schneller und mit unter 0,5 % Fehlern.</p></div></div>
       <div class="tools"><span>Spring Boot</span><span>Zoho CRM</span><span>XML / SFTP</span><span>Rulesets</span></div>
     </div>
     <div class="card"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>invoice-pipeline.yml</span><em><span data-l="en">in production</span><span data-l="de">produktiv</span></em></div>
@@ -967,7 +1116,7 @@ details.deckwrap summary small{color:var(--muted)}
   ],
   <span class="k">"on_match"</span>: { <span class="k">"trusted"</span>: <span class="s">"xml_to_sftp"</span>, <span class="k">"other"</span>: <span class="s">"quick_review"</span> },
   <span class="k">"on_no_match"</span>: <span class="s">"manual_review"</span>
-}</pre></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 7"><span class="sn">04 / problems solved</span><h4><span data-l="en">Real-world problems, fixed with my team</span><span data-l="de">Echte Probleme, mit meinem Team gelöst</span></h4><p data-l="en">Issues from live operation, and how we handled them.</p><p data-l="de">Probleme aus dem laufenden Betrieb und wie wir sie gelöst haben.</p><div class="body"><div class="fixes"><div><span class="pb"><b><span data-l="en">Wrong names from OCR</span><span data-l="de">Falsche Namen aus OCR</span></b><span data-l="en">Seller or customer name sometimes wrong</span><span data-l="de">Verkäufer- oder Kundenname manchmal falsch</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Compare with the CRM lists (starts with / ends with / contains) and show the correct name</span><span data-l="de">Abgleich mit den CRM-Listen (beginnt mit / endet mit / enthält) und korrekten Namen anzeigen</span></span></div><div><span class="pb"><b><span data-l="en">Real customer hidden</span><span data-l="de">Echter Kunde versteckt</span></b><span data-l="en">Extracted data showed the buying group, not the end customer</span><span data-l="de">Erfasste Daten zeigten die Einkaufsgruppe, nicht den Endkunden</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Keyword rules in DE/FR/IT/EN first; then a CRM lookup with a review queue, old rules kept as fallback</span><span data-l="de">Zuerst Keyword-Regeln in DE/FR/IT/EN; dann CRM-Abgleich mit Prüf-Warteschlange, alte Regeln als Fallback</span></span></div><div><span class="pb"><b><span data-l="en">Suppliers with branches</span><span data-l="de">Lieferanten mit Filialen</span></b><span data-l="en">Branch not in the structured data</span><span data-l="de">Filiale nicht in den strukturierten Daten</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Read it from the invoice text with start and end markers; supplier + branch became the unique key</span><span data-l="de">Aus dem Rechnungstext mit Start- und End-Markern gelesen; Lieferant + Filiale als eindeutiger Schlüssel</span></span></div><div><span class="pb"><b><span data-l="en">Signed PDFs slipping through</span><span data-l="de">Signierte PDFs rutschten durch</span></b><span data-l="en">A 5-minute job missed some signed invoices</span><span data-l="de">Ein 5-Minuten-Job verpasste einzelne signierte Rechnungen</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Signature removed at submission instead, with 3 retries, logging and a weekly safety scan</span><span data-l="de">Signatur stattdessen beim Einreichen entfernt, mit 3 Wiederholungen, Logging und wöchentlichem Kontroll-Scan</span></span></div><div><span class="pb"><b><span data-l="en">Vendor limits</span><span data-l="de">Grenzen beim Anbieter</span></b><span data-l="en">Files over 350 KB rejected; outages and timeouts left ~195 invoices unprocessed</span><span data-l="de">Dateien über 350 KB abgelehnt; Ausfälle und Timeouts liessen ca. 195 Rechnungen liegen</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Reprocessed oversized files, sent very large ones in parts, traced and resubmitted the stuck invoices</span><span data-l="de">Zu grosse Dateien neu verarbeitet, sehr grosse in Teilen gesendet, liegengebliebene Rechnungen gefunden und neu eingereicht</span></span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="5 / 7"><span class="sn">05 / who decided what</span><h4><span data-l="en">Who decided what</span><span data-l="de">Wer was entschieden hat</span></h4><p data-l="en">The client sets the requirements. I'm responsible for delivering them and for the decisions in between.</p><p data-l="de">Der Kunde gibt die Anforderungen vor. Ich bin für die Umsetzung verantwortlich und für die Entscheidungen dazwischen.</p><div class="body"><div class="who"><div><span class="tag"><span data-l="en">Client &amp; management</span><span data-l="de">Kunde &amp; Geschäftsleitung</span></span><ul><li><span data-l="en">Replace the whole platform</span><span data-l="de">Ganze Plattform ersetzen</span></li><li><span data-l="en">Rules managed by the client</span><span data-l="de">Regeln beim Kunden</span></li><li><span data-l="en">Cut-over date and go/no-go</span><span data-l="de">Umstellungstermin und Go/No-Go</span></li><li><span data-l="en">Already processed signed invoices stay as they are</span><span data-l="de">Bereits verarbeitete signierte Rechnungen bleiben unverändert</span></li></ul></div><div class="me"><span class="tag"><span data-l="en">Me, with the developers</span><span data-l="de">Ich, mit den Entwicklern</span></span><ul><li><span data-l="en">Which extracted fields go into the API calls, which objects to read</span><span data-l="de">Welche erfassten Felder in die API-Calls gehen, welche Objekte gelesen werden</span></li><li><span data-l="en">How VAT lines are handled</span><span data-l="de">Wie MWST-Positionen behandelt werden</span></li><li><span data-l="en">Keyword rules to trace sellers and customers</span><span data-l="de">Keyword-Regeln, um Verkäufer und Kunden zu finden</span></li><li><span data-l="en">Accepted a developer's idea: CRM lookup for customers</span><span data-l="de">Idee eines Entwicklers übernommen: CRM-Abgleich für Kunden</span></li></ul></div><div class="me"><span class="tag"><span data-l="en">My call</span><span data-l="de">Mein Entscheid</span></span><ul><li><span data-l="en">Planned the cut-over steps and the fallback</span><span data-l="de">Umstellungsschritte und Fallback geplant</span></li><li><span data-l="en">CRM fallback when OCR names are wrong</span><span data-l="de">CRM-Abgleich, wenn OCR-Namen falsch sind</span></li><li><span data-l="en">Seller and customer rules kept fully separate</span><span data-l="de">Verkäufer- und Kundenregeln strikt getrennt</span></li><li><span data-l="en">A person always reviews unmatched invoices</span><span data-l="de">Nicht zugeordnete Rechnungen prüft immer eine Person</span></li></ul></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="6 / 7"><span class="sn">06 / cut-over</span><h4><span data-l="en">Switching a live system</span><span data-l="de">Ein Live-System umstellen</span></h4><p data-l="en">Planned with the client, the OCR vendor and the developers. Rollback was ready the whole time.</p><p data-l="de">Geplant mit Kunde, OCR-Anbieter und Entwicklern. Ein Rollback war jederzeit bereit.</p><div class="body"><div class="ladder"><div><b>D−8…−1</b><span data-l="en">Parallel tests: old vs new, OCR, UI, XML</span><span data-l="de">Paralleltests: alt gegen neu, OCR, UI, XML</span></div><div><b>D0</b><span data-l="en">Cut-off: freeze, empty all queues</span><span data-l="de">Cut-off: einfrieren, alle Queues leeren</span></div><div><b>D+1</b><span data-l="en">Clean-up: zero backlog</span><span data-l="de">Bereinigung: null Rückstand</span></div><div><b>D+2…+3</b><span data-l="en">Migration, go/no-go decision</span><span data-l="de">Migration, Go/No-Go-Entscheid</span></div><div><b>D+4</b><span data-l="en">Live, buffered invoices released</span><span data-l="de">Live, gepufferte Rechnungen freigegeben</span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="7 / 7"><span class="sn">07 / results</span><h4><span data-l="en">What changed</span><span data-l="de">Was sich verändert hat</span></h4><p data-l="en">Same team, double the output. Client staff now change rules themselves.</p><p data-l="de">Gleiches Team, doppelte Leistung. Mitarbeitende des Kunden ändern Regeln jetzt selbst.</p><div class="body"><div class="kpis"><div><b>2×</b><span data-l="en">invoices per day (1,200+)</span><span data-l="de">Rechnungen pro Tag (1’200+)</span></div><div><b>−80%</b><span data-l="en">time per invoice</span><span data-l="de">Zeit pro Rechnung</span></div><div><b>&lt;0.5%</b><span data-l="en">error rate, no data lost</span><span data-l="de">Fehlerquote, keine Daten verloren</span></div></div></div></div></div><div class="dnav"><button type="button" class="prev" aria-label="Previous">←</button><div class="dots"></div><span class="ct"></span><button type="button" class="next" aria-label="Next">→</button></div></div></details>
+}</pre></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 7"><span class="sn">04 / problems solved</span><h4><span data-l="en">Real-world problems, fixed with my team</span><span data-l="de">Echte Probleme, mit meinem Team gelöst</span></h4><p data-l="en">Issues from live operation, and how we handled them.</p><p data-l="de">Probleme aus dem laufenden Betrieb und wie wir sie gelöst haben.</p><div class="body"><div class="fixes"><div><span class="pb"><b><span data-l="en">Wrong names from OCR</span><span data-l="de">Falsche Namen aus OCR</span></b><span data-l="en">Seller or customer name sometimes wrong</span><span data-l="de">Verkäufer- oder Kundenname manchmal falsch</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Compare with the CRM lists (starts with / ends with / contains) and show the correct name</span><span data-l="de">Abgleich mit den CRM-Listen (beginnt mit / endet mit / enthält) und korrekten Namen anzeigen</span></span></div><div><span class="pb"><b><span data-l="en">Real customer hidden</span><span data-l="de">Echter Kunde versteckt</span></b><span data-l="en">Extracted data showed the buying group, not the end customer</span><span data-l="de">Erfasste Daten zeigten die Einkaufsgruppe, nicht den Endkunden</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Keyword rules in DE/FR/IT/EN first; then a CRM lookup with a review queue, old rules kept as fallback</span><span data-l="de">Zuerst Keyword-Regeln in DE/FR/IT/EN; dann CRM-Abgleich mit Prüf-Warteschlange, alte Regeln als Fallback</span></span></div><div><span class="pb"><b><span data-l="en">Suppliers with branches</span><span data-l="de">Lieferanten mit Filialen</span></b><span data-l="en">Branch not in the structured data</span><span data-l="de">Filiale nicht in den strukturierten Daten</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Read it from the invoice text with start and end markers; supplier + branch became the unique key</span><span data-l="de">Aus dem Rechnungstext mit Start- und End-Markern gelesen; Lieferant + Filiale als eindeutiger Schlüssel</span></span></div><div><span class="pb"><b><span data-l="en">Signed PDFs slipping through</span><span data-l="de">Signierte PDFs rutschten durch</span></b><span data-l="en">A 5-minute job missed some signed invoices</span><span data-l="de">Ein 5-Minuten-Job verpasste einzelne signierte Rechnungen</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Signature removed at submission instead, with 3 retries, logging and a weekly safety scan</span><span data-l="de">Signatur stattdessen beim Einreichen entfernt, mit 3 Wiederholungen, Logging und wöchentlichem Kontroll-Scan</span></span></div><div><span class="pb"><b><span data-l="en">Vendor limits</span><span data-l="de">Grenzen beim Anbieter</span></b><span data-l="en">Files over 350 KB rejected; outages and timeouts left ~195 invoices unprocessed</span><span data-l="de">Dateien über 350 KB abgelehnt; Ausfälle und Timeouts liessen ca. 195 Rechnungen liegen</span></span><span class="ar">→</span><span class="fx"><span data-l="en">Reprocessed oversized files, sent very large ones in parts, traced and resubmitted the stuck invoices</span><span data-l="de">Zu grosse Dateien neu verarbeitet, sehr grosse in Teilen gesendet, liegengebliebene Rechnungen gefunden und neu eingereicht</span></span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="5 / 7"><span class="sn">05 / who decided what</span><h4><span data-l="en">Who decided what</span><span data-l="de">Wer was entschieden hat</span></h4><p data-l="en">The client sets the requirements. I'm responsible for delivering them and for the decisions in between.</p><p data-l="de">Der Kunde gibt die Anforderungen vor. Ich bin für die Umsetzung verantwortlich und für die Entscheidungen dazwischen.</p><div class="body"><div class="who"><div><span class="tag"><span data-l="en">Client &amp; management</span><span data-l="de">Kunde &amp; Geschäftsleitung</span></span><ul><li><span data-l="en">Replace the whole platform</span><span data-l="de">Ganze Plattform ersetzen</span></li><li><span data-l="en">Rules managed by the client</span><span data-l="de">Regeln beim Kunden</span></li><li><span data-l="en">Cut-over date and go/no-go</span><span data-l="de">Umstellungstermin und Go/No-Go</span></li><li><span data-l="en">Already processed signed invoices stay as they are</span><span data-l="de">Bereits verarbeitete signierte Rechnungen bleiben unverändert</span></li></ul></div><div class="me"><span class="tag"><span data-l="en">Me, with the developers</span><span data-l="de">Ich, mit den Entwicklern</span></span><ul><li><span data-l="en">Which extracted fields go into the API calls, which objects to read</span><span data-l="de">Welche erfassten Felder in die API-Calls gehen, welche Objekte gelesen werden</span></li><li><span data-l="en">How VAT lines are handled</span><span data-l="de">Wie MWST-Positionen behandelt werden</span></li><li><span data-l="en">Keyword rules to trace sellers and customers</span><span data-l="de">Keyword-Regeln, um Verkäufer und Kunden zu finden</span></li><li><span data-l="en">Accepted a developer's idea: CRM lookup for customers</span><span data-l="de">Idee eines Entwicklers übernommen: CRM-Abgleich für Kunden</span></li></ul></div><div class="me"><span class="tag"><span data-l="en">My call</span><span data-l="de">Mein Entscheid</span></span><ul><li><span data-l="en">Planned the cut-over steps and the fallback</span><span data-l="de">Umstellungsschritte und Fallback geplant</span></li><li><span data-l="en">CRM fallback when OCR names are wrong</span><span data-l="de">CRM-Abgleich, wenn OCR-Namen falsch sind</span></li><li><span data-l="en">Seller and customer rules kept fully separate</span><span data-l="de">Verkäufer- und Kundenregeln strikt getrennt</span></li><li><span data-l="en">A person always reviews unmatched invoices</span><span data-l="de">Nicht zugeordnete Rechnungen prüft immer eine Person</span></li></ul></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="6 / 7"><span class="sn">06 / cut-over</span><h4><span data-l="en">Switching a live system</span><span data-l="de">Ein Live-System umstellen</span></h4><p data-l="en">Planned with the client, the OCR vendor and the developers. Rollback was ready the whole time.</p><p data-l="de">Geplant mit Kunde, OCR-Anbieter und Entwicklern. Ein Rollback war jederzeit bereit.</p><div class="body"><div class="ladder"><div><b>D−8…−1</b><span data-l="en">Parallel tests: old vs new, OCR, UI, XML</span><span data-l="de">Paralleltests: alt gegen neu, OCR, UI, XML</span></div><div><b>D0</b><span data-l="en">Cut-off: freeze, empty all queues</span><span data-l="de">Cut-off: einfrieren, alle Queues leeren</span></div><div><b>D+1</b><span data-l="en">Clean-up: zero backlog</span><span data-l="de">Bereinigung: null Rückstand</span></div><div><b>D+2…+3</b><span data-l="en">Migration, go/no-go decision</span><span data-l="de">Migration, Go/No-Go-Entscheid</span></div><div><b>D+4</b><span data-l="en">Live, buffered invoices released</span><span data-l="de">Live, gepufferte Rechnungen freigegeben</span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="7 / 7"><span class="sn">07 / results</span><h4><span data-l="en">What changed</span><span data-l="de">Was sich verändert hat</span></h4><p data-l="en">The same team handles twice as many invoices, and client staff now change the rules themselves.</p><p data-l="de">Dasselbe Team verarbeitet doppelt so viele Rechnungen, und die Mitarbeitenden des Kunden ändern die Regeln jetzt selbst.</p><div class="body"><div class="kpis"><div><b>2×</b><span data-l="en">invoices per day (1,200+)</span><span data-l="de">Rechnungen pro Tag (1’200+)</span></div><div><b>−80%</b><span data-l="en">time per invoice</span><span data-l="de">Zeit pro Rechnung</span></div><div><b>&lt;0.5%</b><span data-l="en">error rate, no data lost</span><span data-l="de">Fehlerquote, keine Daten verloren</span></div></div></div></div></div><div class="dnav"><button type="button" class="prev" aria-label="Previous">←</button><div class="dots"></div><span class="ct"></span><button type="button" class="next" aria-label="Next">→</button></div></div></details>
   <details class="try">
     <summary><span data-l="en">Who sent this invoice? Try the supplier check</span><span data-l="de">Wer hat die Rechnung geschickt? Lieferantenprüfung testen</span><span class="go"><span data-l="en">Try it</span><span data-l="de">Testen</span></span></summary>
     <div class="in">
@@ -1017,7 +1166,7 @@ details.deckwrap summary small{color:var(--muted)}
     </div>
   </div>
 
-  <details class="deckwrap"><summary><span><span data-l="en">The migration, step by step</span><span data-l="de">Die Migration, Schritt für Schritt</span><small>7 slides</small></span><span class="go"><span data-l="en">Walkthrough</span><span data-l="de">Durchgang</span></span></summary><div class="deck" data-deck="p2"><div class="slides" tabindex="0" aria-label="Slides"><div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 7"><span class="sn">01 / starting point</span><h4><span data-l="en">A system nobody could explain</span><span data-l="de">Ein System, das niemand erklären konnte</span></h4><p data-l="en">Excel, Access and a SQL Server database with no documentation, maintained by one external vendor.</p><p data-l="de">Excel, Access und eine SQL-Server-Datenbank ohne Dokumentation, betreut von einem externen Anbieter.</p><div class="body"><div class="kpis"><div><b>180+</b><span data-l="en">tables, no foreign keys</span><span data-l="de">Tabellen, ohne Fremdschlüssel</span></div><div><b>14M+</b><span data-l="en">data cells</span><span data-l="de">Datenzellen</span></div><div><b>~15</b><span data-l="en">mandates, 300+ companies</span><span data-l="de">Mandate, 300+ Firmen</span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="2 / 7"><span class="sn">02 / approach</span><h4><span data-l="en">Map, migrate, reconcile</span><span data-l="de">Mappen, migrieren, abgleichen</span></h4><p data-l="en">Every period is checked against the source until the numbers match exactly.</p><p data-l="de">Jede Periode wird gegen die Quelle geprüft, bis die Zahlen exakt übereinstimmen.</p><div class="body"><div class="arch"><div class="n">SQL Server<small><span data-l="en">legacy</span><span data-l="de">Altsystem</span></small></div><span class="a">→</span><div class="n hl"><span data-l="en">Mapping</span><span data-l="de">Mapping</span><small><span data-l="en">source → target</span><span data-l="de">Quelle → Ziel</span></small></div><span class="a">→</span><div class="n">Pimcore<small>MySQL</small></div><span class="a">→</span><div class="n hl"><span data-l="en">Reconcile</span><span data-l="de">Abgleich</span><small><span data-l="en">diff = 0 ?</span><span data-l="de">Diff = 0 ?</span></small></div><span class="a">↺</span></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 7"><span class="sn">03 / rule model</span><h4><span data-l="en">One rule model, with inheritance</span><span data-l="de">Ein Regelmodell, mit Vererbung</span></h4><p data-l="en">Base rules apply everywhere; a mandate or a report only overrides what is different. Every change is versioned.</p><p data-l="de">Basisregeln gelten überall; ein Mandat oder Bericht überschreibt nur, was anders ist. Jede Änderung ist versioniert.</p><div class="body"><div class="split"><div class="inherit"><span>base</span><span class="a" style="border:0;background:none">→</span><span>mandate</span><span class="a" style="border:0;background:none">→</span><span class="hl">report</span></div><div class="ladder"><div><b><span data-l="en">Phase 1</span><span data-l="de">Phase 1</span></b><span data-l="en">Entry checks</span><span data-l="de">Eingabeprüfung</span></div><div><b><span data-l="en">Phase 2</span><span data-l="de">Phase 2</span></b><span data-l="en">Aggregation</span><span data-l="de">Aggregation</span></div><div><b><span data-l="en">Phase 3</span><span data-l="de">Phase 3</span></b><span data-l="en">Confidentiality</span><span data-l="de">Geheimhaltung</span></div><div><b><span data-l="en">Phase 4</span><span data-l="de">Phase 4</span></b><span data-l="en">Publication</span><span data-l="de">Publikation</span></div></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 7"><span class="sn">04 / under the hood</span><h4><span data-l="en">A confidentiality rule, simplified</span><span data-l="de">Eine Geheimhaltungsregel, vereinfacht</span></h4><p data-l="en">Example values. In the platform, limits are set per mandate.</p><p data-l="de">Beispielwerte. In der Plattform werden die Grenzen pro Mandat gesetzt.</p><div class="body"><pre class="code"><span class="c"># simplified example – checked for every cell</span>
+  <details class="deckwrap"><summary><span><span data-l="en">The migration, step by step</span><span data-l="de">Die Migration, Schritt für Schritt</span><small>7 slides</small></span><span class="go"><span data-l="en">Walkthrough</span><span data-l="de">Durchgang</span></span></summary><div class="deck" data-deck="p2"><div class="slides" tabindex="0" aria-label="Slides"><div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 7"><span class="sn">01 / starting point</span><h4><span data-l="en">Legacy data with no documentation</span><span data-l="de">Altdaten ohne Dokumentation</span></h4><p data-l="en">Excel, Access and a SQL Server database with no documentation, maintained by one external vendor.</p><p data-l="de">Excel, Access und eine SQL-Server-Datenbank ohne Dokumentation, betreut von einem externen Anbieter.</p><div class="body"><div class="kpis"><div><b>180+</b><span data-l="en">tables, no foreign keys</span><span data-l="de">Tabellen, ohne Fremdschlüssel</span></div><div><b>14M+</b><span data-l="en">data cells</span><span data-l="de">Datenzellen</span></div><div><b>~15</b><span data-l="en">mandates, 300+ companies</span><span data-l="de">Mandate, 300+ Firmen</span></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="2 / 7"><span class="sn">02 / approach</span><h4><span data-l="en">Map, migrate, reconcile</span><span data-l="de">Mappen, migrieren, abgleichen</span></h4><p data-l="en">Every period is checked against the source until the numbers match exactly.</p><p data-l="de">Jede Periode wird gegen die Quelle geprüft, bis die Zahlen exakt übereinstimmen.</p><div class="body"><div class="arch"><div class="n">SQL Server<small><span data-l="en">legacy</span><span data-l="de">Altsystem</span></small></div><span class="a">→</span><div class="n hl"><span data-l="en">Mapping</span><span data-l="de">Mapping</span><small><span data-l="en">source → target</span><span data-l="de">Quelle → Ziel</span></small></div><span class="a">→</span><div class="n">Pimcore<small>MySQL</small></div><span class="a">→</span><div class="n hl"><span data-l="en">Reconcile</span><span data-l="de">Abgleich</span><small><span data-l="en">diff = 0 ?</span><span data-l="de">Diff = 0 ?</span></small></div><span class="a">↺</span></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 7"><span class="sn">03 / rule model</span><h4><span data-l="en">One rule model, with inheritance</span><span data-l="de">Ein Regelmodell, mit Vererbung</span></h4><p data-l="en">Base rules apply everywhere; a mandate or a report only overrides what is different. Every change is versioned.</p><p data-l="de">Basisregeln gelten überall; ein Mandat oder Bericht überschreibt nur, was anders ist. Jede Änderung ist versioniert.</p><div class="body"><div class="split"><div class="inherit"><span>base</span><span class="a" style="border:0;background:none">→</span><span>mandate</span><span class="a" style="border:0;background:none">→</span><span class="hl">report</span></div><div class="ladder"><div><b><span data-l="en">Phase 1</span><span data-l="de">Phase 1</span></b><span data-l="en">Entry checks</span><span data-l="de">Eingabeprüfung</span></div><div><b><span data-l="en">Phase 2</span><span data-l="de">Phase 2</span></b><span data-l="en">Aggregation</span><span data-l="de">Aggregation</span></div><div><b><span data-l="en">Phase 3</span><span data-l="de">Phase 3</span></b><span data-l="en">Confidentiality</span><span data-l="de">Geheimhaltung</span></div><div><b><span data-l="en">Phase 4</span><span data-l="de">Phase 4</span></b><span data-l="en">Publication</span><span data-l="de">Publikation</span></div></div></div></div></div><div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 7"><span class="sn">04 / under the hood</span><h4><span data-l="en">A confidentiality rule, simplified</span><span data-l="de">Eine Geheimhaltungsregel, vereinfacht</span></h4><p data-l="en">Example values. In the platform, limits are set per mandate.</p><p data-l="de">Beispielwerte. In der Plattform werden die Grenzen pro Mandat gesetzt.</p><div class="body"><pre class="code"><span class="c"># simplified example – checked for every cell</span>
 <span class="k">secrecy</span>:
   <span class="k">min_reporters</span>: <span class="n">3</span>
   <span class="k">max_top1_share</span>: <span class="n">0.70</span>
@@ -1136,8 +1285,8 @@ details.deckwrap summary small{color:var(--muted)}
       </div>
       <div class="legend"><span><i style="background:var(--acc)"></i><span data-l="en">~30 developers, testers, designers in India</span><span data-l="de">ca. 30 Entwickler, Tester, Designer in Indien</span></span><span><i style="background:#7FA3B8"></i><span data-l="en">8 colleagues in Switzerland</span><span data-l="de">8 Kollegen in der Schweiz</span></span></div>
     </div>
-    <p style="margin:0;font-size:19px" data-l="en">I'm the bridge: I turn what the client needs into clear tasks for the developers, and explain technical topics back in plain language.</p>
-    <p style="margin:0;font-size:19px" data-l="de">Ich bin die Brücke: Ich übersetze, was der Kunde braucht, in klare Aufgaben für die Entwickler, und erkläre Technisches wieder in einfacher Sprache.</p>
+    <p style="margin:0;font-size:19px" data-l="en">I turn what the client needs into clear tasks for the developers, and explain technical topics back to the client in plain language.</p>
+    <p style="margin:0;font-size:19px" data-l="de">Ich übersetze, was der Kunde braucht, in klare Aufgaben für die Entwickler und erkläre dem Kunden Technisches in einfacher Sprache.</p>
   </div>
   <div class="steps">
     <div><span class="ic"><svg width="22" height="22"><use href="#i-db"/></svg></span><b data-l="en">Understand</b><b data-l="de">Verstehen</b><span data-l="en">the data first</span><span data-l="de">zuerst die Daten</span></div>
@@ -1164,7 +1313,7 @@ details.deckwrap summary small{color:var(--muted)}
   <div class="facts">
     <div><h3 data-l="en">Certifications</h3><h3 data-l="de">Zertifikate</h3><p>IBM IT Project Manager</p><p>CompTIA DataSys+ ce</p><p>Pimcore Consultant · Enterprise Developer</p></div>
     <div><h3 data-l="en">Languages</h3><h3 data-l="de">Sprachen</h3><p data-l="en">English · native</p><p data-l="de">Englisch · Muttersprache</p><p data-l="en">Afrikaans · native</p><p data-l="de">Afrikaans · Muttersprache</p><p data-l="en">German · B1, in a course now</p><p data-l="de">Deutsch · B1, aktuell im Kurs</p></div>
-    <div><h3 data-l="en">Open to</h3><h3 data-l="de">Offen für</h3><p data-l="en">IT Project Manager</p><p data-l="de">IT-Projektleitung</p><p>Data Analyst</p><p data-l="en">Application / IT Support</p><p data-l="de">Applikationsbetreuung / IT-Support</p></div>
+    <div><h3 data-l="en">Open to</h3><h3 data-l="de">Offen für</h3><p data-l="en">IT project management</p><p data-l="de">IT-Projektleitung</p><p data-l="en">Business analysis</p><p data-l="de">Business-Analyse</p><p data-l="en">Data &amp; platforms (Zoho, Pimcore)</p><p data-l="de">Daten &amp; Plattformen (Zoho, Pimcore)</p><p data-l="en">Technical operations</p><p data-l="de">Technical Operations</p></div>
   </div>
 </section>
 
@@ -1184,11 +1333,8 @@ details.deckwrap summary small{color:var(--muted)}
 <section class="sec" id="cv">
   <h2 data-l="en">Download my CV</h2><h2 data-l="de">Lebenslauf herunterladen</h2>
   <div class="dl">
-    <div class="pf"><b data-l="en">This portfolio as PDF</b><b data-l="de">Dieses Portfolio als PDF</b><span class="note" style="margin:0 0 10px;display:block" data-l="en">8 pages, to attach to an application</span><span class="note" style="margin:0 0 10px;display:block" data-l="de">6 Seiten, als Anhang zur Bewerbung</span><a download href="cv/Portfolio-Hafeni-Nghidinwa-EN.pdf">EN</a><a download href="cv/Portfolio-Hafeni-Nghidinwa-DE.pdf">DE</a></div>
-    <div><b data-l="en">IT Project Manager</b><b data-l="de">IT-Projektleiter</b><a download href="cv/CV-Hafeni-Nghidinwa-IT-Project-Manager-EN.pdf">EN</a><a download href="cv/Lebenslauf-Hafeni-Nghidinwa-IT-Projektleiter-DE.pdf">DE</a></div>
-    <div><b>Data Analyst</b><a download href="cv/CV-Hafeni-Nghidinwa-Data-Analyst-EN.pdf">EN</a><a download href="cv/Lebenslauf-Hafeni-Nghidinwa-Data-Analyst-DE.pdf">DE</a></div>
-    <div><b data-l="en">Application Support</b><b data-l="de">Applikationsbetreuung</b><a download href="cv/CV-Hafeni-Nghidinwa-Application-Support-EN.pdf">EN</a><a download href="cv/Lebenslauf-Hafeni-Nghidinwa-Applikationsbetreuung-DE.pdf">DE</a></div>
-    <div><b>IT Support Specialist</b><a download href="cv/CV-Hafeni-Nghidinwa-IT-Support-Specialist-EN.pdf">EN</a><a download href="cv/Lebenslauf-Hafeni-Nghidinwa-IT-Support-Specialist-DE.pdf">DE</a></div>
+    
+    <div><b data-l="en">CV</b><b data-l="de">Lebenslauf</b><a download href="cv/CV-Hafeni-Nghidinwa-EN.pdf">EN</a><a download href="cv/Lebenslauf-Hafeni-Nghidinwa-DE.pdf">DE</a></div>
   </div>
     <p class="note" data-l="en">Web versions without address, phone and date of birth. Full version on request.</p>
   <p class="note" data-l="de">Web-Versionen ohne Adresse, Telefon und Geburtsdatum. Vollständige Version auf Anfrage.</p>
@@ -1197,8 +1343,8 @@ details.deckwrap summary small{color:var(--muted)}
 <section class="contact" id="contact">
   <div>
     <h2 data-l="en">Let's talk.</h2><h2 data-l="de">Lassen Sie uns sprechen.</h2>
-    <p data-l="en">Looking for a role in IT project management, data or application support in Switzerland. Happy to call any time.</p>
-    <p data-l="de">Ich suche eine Stelle in IT-Projektleitung, Daten oder Applikationsbetreuung in der Schweiz. Für ein Gespräch jederzeit bereit.</p>
+    <p data-l="en">Looking for a role in IT project management, business analysis or data and platform work in Switzerland. Happy to call any time.</p>
+    <p data-l="de">Ich suche eine Stelle in IT-Projektleitung, Business-Analyse oder im Daten- und Plattformbereich in der Schweiz. Für ein Gespräch jederzeit bereit.</p>
   </div>
   <div class="lines">
     <div><a href="mailto:hafenihafa@gmail.com">hafenihafa@gmail.com</a><button class="copy" type="button" id="copy-mail">Copy</button></div>
